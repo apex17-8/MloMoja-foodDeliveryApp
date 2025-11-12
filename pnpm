@@ -1,0 +1,32 @@
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Progress: resolved 1, reused 1, downloaded 0, added 0
+Progress: resolved 2, reused 1, downloaded 0, added 0
+Progress: resolved 2, reused 2, downloaded 0, added 0
+Progress: resolved 4, reused 3, downloaded 0, added 0
+Progress: resolved 5, reused 4, downloaded 0, added 0
+Progress: resolved 5, reused 5, downloaded 0, added 0
+Progress: resolved 6, reused 5, downloaded 0, added 0
+Progress: resolved 6, reused 6, downloaded 0, added 0
+Progress: resolved 7, reused 6, downloaded 0, added 0
+Progress: resolved 7, reused 7, downloaded 0, added 0
+Progress: resolved 8, reused 7, downloaded 0, added 0
+Progress: resolved 8, reused 8, downloaded 0, added 0
+Progress: resolved 9, reused 8, downloaded 0, added 0
+Progress: resolved 10, reused 9, downloaded 0, added 0
+Progress: resolved 10, reused 10, downloaded 0, added 0
+Progress: resolved 11, reused 10, downloaded 0, added 0
+Progress: resolved 12, reused 11, downloaded 0, added 0
+Progress: resolved 12, reused 12, downloaded 0, added 0
+Progress: resolved 14, reused 13, downloaded 0, added 0
+Progress: resolved 14, reused 14, downloaded 0, added 0
+Progress: resolved 16, reused 15, downloaded 0, added 0
+Progress: resolved 16, reused 15, downloaded 1, added 0
+Progress: resolved 16, reused 16, downloaded 1, added 0
+ ERR_PNPM_FETCH_404  GET https://registry.npmjs.org/@tailwindcss%2FvitePS: Not Found - 404
+
+This error happened while installing a direct dependency of C:\Users\YAMOTO\Desktop\MloMoja\frontend\MloMoja-foodDeliveryApp
+
+@tailwindcss/vitePS is not in the npm registry, or you have no permission to fetch it.
+
+No authorization header was set for the request.
+Progress: resolved 17, reused 16, downloaded 1, added 0
